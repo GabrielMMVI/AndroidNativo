@@ -1,0 +1,122 @@
+[
+  {
+    "Id": 1,
+    "Title": "Maçã",
+    "Subtitle": "Fruta vermelha",
+    "Description": "Uma maçã suculenta."
+  },
+  {
+    "Id": 2,
+    "Title": "Banana",
+    "Subtitle": "Fruta amarela",
+    "Description": "Boa para energia rápida."
+  },
+  {
+    "Id": 3,
+    "Title": "Laranja",
+    "Subtitle": "Cítrica",
+    "Description": "Rica em vitamina C."
+  },
+  {
+    "Id": 4,
+    "Title": "Pera",
+    "Subtitle": "Fruta doce",
+    "Description": "Textura macia."
+  },
+  {
+    "Id": 5,
+    "Title": "Uva",
+    "Subtitle": "Pequena e doce",
+    "Description": "Ótima como snack."
+  },
+  {
+    "Id": 6,
+    "Title": "Abacaxi",
+    "Subtitle": "Tropical",
+    "Description": "Sabor marcante."
+  },
+  {
+    "Id": 7,
+    "Title": "Manga",
+    "Subtitle": "Exótica",
+    "Description": "Perfeita para suco."
+  },
+  {
+    "Id": 8,
+    "Title": "Morango",
+    "Subtitle": "Pequena e vermelha",
+    "Description": "Muito usada em sobremesas."
+  },
+  {
+    "Id": 9,
+    "Title": "Melão",
+    "Subtitle": "Refrescante",
+    "Description": "Boa para o verão."
+  },
+  {
+    "Id": 10,
+    "Title": "Kiwi",
+    "Subtitle": "Ácido e doce",
+    "Description": "Sementes comestíveis."
+  },
+  {
+    "Id": 11,
+    "Title": "Mamão",
+    "Subtitle": "Macio",
+    "Description": "Ajuda na digestão."
+  },
+  {
+    "Id": 12,
+    "Title": "Coco",
+    "Subtitle": "Tropical",
+    "Description": "Água e polpa versáteis."
+  },
+  {
+    "Id": 13,
+    "Title": "Limão",
+    "Subtitle": "Cítrico forte",
+    "Description": "Ótimo para temperos."
+  },
+  {
+    "Id": 14,
+    "Title": "Ameixa",
+    "Subtitle": "Doce e suculenta",
+    "Description": "Boa no café da manhã."
+  },
+  {
+    "Id": 15,
+    "Title": "Tangerina",
+    "Subtitle": "Fácil de descascar",
+    "Description": "Pequenas gomos suculentos."
+  },
+  {
+    "Id": 16,
+    "Title": "Cereja",
+    "Subtitle": "Pequena e vermelha",
+    "Description": "Sabor marcante e festa."
+  },
+  {
+    "Id": 17,
+    "Title": "Framboesa",
+    "Subtitle": "Fruta silvestre",
+    "Description": "Delicada e perfumada."
+  },
+  {
+    "Id": 18,
+    "Title": "Amora",
+    "Subtitle": "Silvestre",
+    "Description": "Ótima para geleias."
+  },
+  {
+    "Id": 19,
+    "Title": "Pêssego",
+    "Subtitle": "Suculento",
+    "Description": "Perfeito para sobremesas."
+  },
+  {
+    "Id": 20,
+    "Title": "Acerola",
+    "Subtitle": "Muito vitamina C",
+    "Description": "Pequena e bem ácida."
+  }
+]
